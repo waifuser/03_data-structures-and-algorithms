@@ -18,7 +18,7 @@ public class Practice1 {
     public String solution(Integer[] notes) {
         StringBuilder sb = new StringBuilder();
 
-        // 풍선을 Deque에 삽입
+        /* 풍선을 Deque에 삽입 */
         Deque<Ballon> ballons = new ArrayDeque<>();
         for(int i = 0; i < notes.length; i++) {
             ballons.addLast(new Ballon(i + 1, notes[i]));
