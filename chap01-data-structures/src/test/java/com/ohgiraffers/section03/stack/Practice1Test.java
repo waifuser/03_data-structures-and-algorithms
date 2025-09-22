@@ -9,7 +9,6 @@ import org.junit.jupiter.params.provider.MethodSource;
 
 import java.util.stream.Stream;
 
-
 /* 괄호 - 백준(9012) */
 class Practice1Test {
 
