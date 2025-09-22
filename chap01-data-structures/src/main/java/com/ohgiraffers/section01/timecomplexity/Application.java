@@ -10,6 +10,7 @@ public class Application {
         System.out.println(getFirst(arr));
         System.out.println(binarySearch(arr,7));
         System.out.println(Arrays.toString(reverse(arr)));
+        System.out.println(fibonacci(100));
     }
 
     /* 상수 시간 O(1) */
@@ -47,6 +48,17 @@ public class Application {
             reversed[i] = arr[arr.length - 1 - i];
         }
         return reversed;
+    }
+
+    /* 지수 시간 O(2^n) */
+    private static int fibonacci(int n) {
+        // 기본 사례: n이 0 또는 1인 경우
+        if(n <= 1) {
+            return n;
+        }
+
+        // 재귀 사례 : 피보나치 수열의 정의에 따라 계산
+        return fibonacci(n - 1) + fibonacci(n - 2);
     }
 
 
